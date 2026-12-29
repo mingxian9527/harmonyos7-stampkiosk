@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "value": "街角咖啡随行卡：HarmonyOS 7 元服务集章界面示例",
+      "name": "module_desc"
+    },
+    {
+      "value": "街角咖啡随行卡 示例",
+      "name": "EntryAbility_desc"
+    },
+    {
+      "value": "街角咖啡随行卡",
+      "name": "EntryAbility_label"
+    }
+  ]
+}
